@@ -1,0 +1,17 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        mavenCentral()
+        maven {
+            url = "https://maven.hytale-modding.info/releases"
+            name = "HytaleModdingReleases"
+        }
+    }
+}
+
+include 'API'
+include 'Plugin'
+
+rootProject.name = 'SpooklyHyCore'
+
+include 'Test'

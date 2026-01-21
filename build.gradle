@@ -1,0 +1,62 @@
+plugins {
+    id 'java'
+    id "io.freefair.lombok" version "9.1.0" apply false
+    id "com.diffplug.spotless" version "8.1.0"
+    id 'com.github.johnrengelman.shadow' version '8.1.1'
+    id("hytale-mod") version "0.+" apply false
+}
+
+group = 'net.spookly'
+version = project.plugin_version
+
+repositories {
+    mavenCentral()
+    maven {
+        url = "https://maven.hytale-modding.info/releases"
+        name = "HytaleModdingReleases"
+    }
+}
+
+dependencies {
+    implementation project(":API")
+    implementation project(":Plugin")
+}
+
+allprojects {
+    apply plugin: "java"
+    apply plugin: "io.freefair.lombok"
+    apply plugin: "com.diffplug.spotless"
+    apply plugin: "hytale-mod"
+
+    dependencies {
+
+    }
+
+    spotless {
+        java {
+            googleJavaFormat()
+//            removeUnusedImports()
+//            importOrder('java', 'javax', '', 'com.hypixel', '', 'de.spookly', '')
+//            leadingTabsToSpaces(4)
+//            endWithNewline()
+        }
+    }
+
+//    processResources {
+//        def props = [version: version]
+//        inputs.properties props
+//        filteringCharset 'UTF-8'
+//        filesMatching('manifest.json') {
+//            expand props
+//        }
+//    }
+}
+
+shadowJar {
+    archiveFileName = "SpooklyCore-Hytale-${version}.jar"
+}
+
+build {
+    dependsOn(shadowJar, spotlessApply)
+}
+
