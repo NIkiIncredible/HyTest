@@ -1,0 +1,42 @@
+plugins {
+    id 'java'
+    id 'com.gradleup.shadow' version '9.3+'
+}
+
+group = 'net.spookly'
+version = '1.0.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation project(':SpooklyUtils')
+}
+
+hytale {
+    manifest {
+        Group = "Spookly"
+        Name = "LobbySystem"
+        Main = "net.spookly.LobbySystem.LobbySystem"
+        IncludesAssetPack = true
+    }
+}
+
+
+build {
+    dependsOn shadowJar
+}
+
+tasks.shadowJar {
+    archiveFileName = "SpooklyLobby-${version}.jar"
+    dependencies {
+        exclude(dependency("com.hypixel.hytale:Server:.*"))
+        exclude(dependency("org.projectlombok:lombok:.*"))
+
+    }
+//    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+//    filesNotMatching("META-INF/services/**") {
+//        duplicatesStrategy = DuplicatesStrategy.EXCLUDE // Or FAIL.
+//    }
+}

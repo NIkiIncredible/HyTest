@@ -1,0 +1,10 @@
+{
+    "Group": "Spookly",
+    "Name": "LobbySystem",
+    "Version": "1.0.0-SNAPSHOT",
+    "Authors": [],
+    "DisabledByDefault": false,
+    "IncludesAssetPack": true,
+    "ServerVersion": "*",
+    "Main": "net.spookly.LobbySystem.LobbySystem"
+}

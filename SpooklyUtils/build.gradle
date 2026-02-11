@@ -1,0 +1,16 @@
+plugins {
+    id 'java'
+}
+
+group = 'net.spookly'
+version = '1.0.0-SNAPSHOT'
+
+repositories {
+}
+
+dependencies {
+}
+
+test {
+    useJUnitPlatform()
+}

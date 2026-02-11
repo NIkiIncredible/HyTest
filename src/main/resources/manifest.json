@@ -1,0 +1,10 @@
+{
+    "Group": "Netspookly",
+    "Name": "SpooklyHyCore",
+    "Version": "1.0.0-SNAPSHOT",
+    "Authors": [],
+    "DisabledByDefault": false,
+    "IncludesAssetPack": false,
+    "ServerVersion": "*",
+    "Main": "netspookly.spooklyhycore.SpooklyHyCore"
+}

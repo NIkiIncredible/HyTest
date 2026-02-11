@@ -1,0 +1,10 @@
+{
+    "Group": "Netspookly",
+    "Name": "API",
+    "Version": "1.0.0-SNAPSHOT",
+    "Authors": [],
+    "DisabledByDefault": false,
+    "IncludesAssetPack": false,
+    "ServerVersion": "*",
+    "Main": "netspookly.api.API"
+}
