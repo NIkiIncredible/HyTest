@@ -9,7 +9,6 @@ import com.hypixel.hytale.server.core.event.events.ecs.BreakBlockEvent;
 import com.hypixel.hytale.server.core.event.events.ecs.PlaceBlockEvent;
 import com.hypixel.hytale.server.core.universe.PlayerRef;
 import com.hypixel.hytale.server.core.universe.world.storage.EntityStore;
-import java.util.logging.Level;
 import javax.annotation.Nonnull;
 import net.spookly.LobbySystem.LobbySystem;
 import net.spookly.LobbySystem.command.BuildCommand;
