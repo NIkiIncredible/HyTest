@@ -10,7 +10,9 @@
           <set>
             <option value="$PROJECT_DIR$" />
             <option value="$PROJECT_DIR$/API" />
+            <option value="$PROJECT_DIR$/LobbySystem" />
             <option value="$PROJECT_DIR$/Plugin" />
+            <option value="$PROJECT_DIR$/SpooklyUtils" />
             <option value="$PROJECT_DIR$/Test" />
           </set>
         </option>

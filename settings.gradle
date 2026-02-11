@@ -15,3 +15,5 @@ include 'Plugin'
 rootProject.name = 'SpooklyHyCore'
 
 include 'Test'
+include 'LobbySystem'
+include 'SpooklyUtils'

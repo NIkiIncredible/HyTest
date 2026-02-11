@@ -10,10 +10,11 @@ public class CameraUtils {
     ServerCameraSettings cameraSettings = new ServerCameraSettings();
     cameraSettings.positionLerpSpeed = 0.2F;
     cameraSettings.rotationLerpSpeed = 0.2F;
-    cameraSettings.distance = 10.0F;
+    cameraSettings.distance = 15.0F;
     cameraSettings.displayCursor = true;
     cameraSettings.isFirstPerson = false;
-    cameraSettings.movementForceRotationType = MovementForceRotationType.Custom;
+    cameraSettings.movementForceRotationType = MovementForceRotationType.AttachedToHead;
+
     cameraSettings.movementMultiplier = new Vector3f(1.0F, 1.0F, 0.0F);
     cameraSettings.eyeOffset = true;
     cameraSettings.positionDistanceOffsetType = PositionDistanceOffsetType.DistanceOffset;

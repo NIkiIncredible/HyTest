@@ -25,7 +25,7 @@ public class TeleportUtils {
     Ref<EntityStore> playerRef = player.getReference();
     if (playerRef == null) return;
 
-    Teleport spawnTeleport = new Teleport(world, location, rotation);
+    Teleport spawnTeleport = Teleport.createForPlayer(world, location, rotation);
     world
         .getEntityStore()
         .getStore()

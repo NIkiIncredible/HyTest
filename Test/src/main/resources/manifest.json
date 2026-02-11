@@ -1,8 +1,11 @@
 {
-  "Group": "net.spookly",
-  "Name": "Hyprox",
-  "Version": "${version}",
-  "Author": "Spookly",
-  "Description": "Hyprox agent stub (optional backend plugin)",
-  "Main": "net.spookly.Main"
+    "Group": "net.spookly",
+    "Name": "Hyprox",
+    "Version": "${version}",
+    "Description": "Hyprox agent stub (optional backend plugin)",
+    "Authors": [],
+    "DisabledByDefault": false,
+    "IncludesAssetPack": false,
+    "ServerVersion": "*",
+    "Main": "net.spookly.Main"
 }
