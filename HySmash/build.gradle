@@ -1,0 +1,43 @@
+plugins {
+    id 'java'
+    id 'java-library'
+    id 'com.gradleup.shadow' version '9.3+'
+}
+
+group = 'net.spookly.hysmash'
+version = '1.0.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+    maven { url "https://repo.papermc.io/repository/maven-public/"}
+    maven { url 'https://repo.codemc.io/repository/ArikSquad/' }
+}
+
+dependencies {
+    implementation project(':SpooklyUtils')
+    implementation 'eu.mikart.adventure:adventure-platform-hytale:+'
+    api("net.kyori:adventure-platform-api:4.4.2-SNAPSHOT")
+    api("net.kyori:adventure-platform-facet:4.4.2-SNAPSHOT")
+}
+
+hytale {
+    manifest {
+        Group = "Spookly"
+        Name = "HySmash"
+        Main = "net.spookly.HySmash.HySmash"
+        IncludesAssetPack = true
+    }
+}
+
+build {
+    dependsOn shadowJar
+}
+
+tasks.shadowJar {
+    archiveFileName = "SpooklyLobby-${version}.jar"
+    dependencies {
+        exclude(dependency("com.hypixel.hytale:Server:.*"))
+        exclude(dependency("org.projectlombok:lombok:.*"))
+
+    }
+}

@@ -1,18 +1,13 @@
 package net.spookly.core.team;
 
-import org.bukkit.event.Event;
+import com.hypixel.hytale.event.IEvent;
+import lombok.NonNull;
 
-import org.jetbrains.annotations.NotNull;
 
-public abstract class TeamEvent extends Event {
+public abstract class TeamEvent implements IEvent<Team> {
     protected Team team;
 
-    public TeamEvent(@NotNull final Team who) {
-        team = who;
-    }
-
-    public TeamEvent(@NotNull final Team who, boolean async) {
-        super(async);
+    public TeamEvent(@NonNull final Team who) {
         team = who;
     }
 
@@ -21,7 +16,7 @@ public abstract class TeamEvent extends Event {
      *
      * @return Team who is involved in this event
      */
-    @NotNull
+    @NonNull
     public final Team getTeam() {
         return team;
     }

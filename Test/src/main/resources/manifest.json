@@ -5,7 +5,7 @@
     "Description": "Hyprox agent stub (optional backend plugin)",
     "Authors": [],
     "DisabledByDefault": false,
-    "IncludesAssetPack": false,
+    "IncludesAssetPack": true,
     "ServerVersion": "*",
     "Main": "net.spookly.Main"
 }

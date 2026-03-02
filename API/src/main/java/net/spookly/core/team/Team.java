@@ -191,7 +191,7 @@ public interface Team {
          * @deprecated use {@link #display(TeamDisplay)} instead
          */
         @Deprecated
-        Builder prefix(final Component prefix);
+        Builder prefix(final Message prefix);
 
         /**
          * Sets the display properties of the team.
@@ -207,7 +207,7 @@ public interface Team {
          * @param teamName the name of the team.
          * @return the builder instance.
          */
-        Builder teamName(final Component teamName);
+        Builder teamName(final Message teamName);
 
         /**
          * Adds an object to the team's memory storage.

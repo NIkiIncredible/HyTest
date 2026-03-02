@@ -1,0 +1,80 @@
+$Common = "Common.ui";
+
+@TextHighlightGradientMask = "Common/HighlightedLabelGradient.png";
+
+SceneBlur {
+  Visible: true;
+}
+
+Group {
+  Anchor: (Full: 0);
+  LayoutMode: Center;
+
+    Group {
+      LayoutMode: MiddleCenter;
+
+      TimerLabel #Timer {
+        Style: (...$Common.@TitleStyle, FontSize: 64, Alignment: Center);
+        Anchor: (Width: 250);
+        MaskTexturePath: @TextHighlightGradientMask;
+        Padding: (Bottom: 100);
+        Seconds: 60;
+      }
+
+        Group {
+          LayoutMode: LeftCenterWrap;
+          Anchor: (Width: 1000);
+
+          ItemSlotButton {
+            Anchor: (Width: 150, Height: 150);
+            Padding: (Full: 15);
+            Background: (...$Common.@DefaultSquareButtonDefaultBackground);
+            FlexWeight: 1;
+            Style: (...$Common.@SecondaryButtonStyle);
+            ItemIcon {
+              ItemId: "Tool_Pickaxe_Iron";
+            }
+          }
+
+          ItemSlotButton {
+            Anchor: (Width: 150, Height: 150);
+            Padding: (Full: 15);
+            Background: (...$Common.@DefaultSquareButtonDefaultBackground);
+            FlexWeight: 1;
+            ItemIcon {
+              ItemId: "Tool_Pickaxe_Iron";
+            }
+          }
+
+          ItemSlotButton {
+            Anchor: (Width: 150, Height: 150);
+            Padding: (Full: 15);
+            Background: (...$Common.@DefaultSquareButtonDefaultBackground);
+            FlexWeight: 1;
+            ItemIcon {
+              ItemId: "Tool_Pickaxe_Iron";
+            }
+          }
+
+          ItemSlotButton {
+            Anchor: (Width: 150, Height: 150);
+            Padding: (Full: 15);
+            Background: (...$Common.@DefaultSquareButtonDefaultBackground);
+            FlexWeight: 1;
+            ItemIcon {
+              ItemId: "Tool_Pickaxe_Iron";
+            }
+          }
+
+          ItemSlotButton {
+            Anchor: (Width: 150, Height: 150);
+            Padding: (Full: 15);
+            Background: (...$Common.@DefaultSquareButtonDefaultBackground);
+            FlexWeight: 1;
+            ItemIcon {
+              ItemId: "Tool_Pickaxe_Iron";
+            }
+          }
+        }
+    }
+}

@@ -18,6 +18,7 @@ import java.util.logging.Level;
 import lombok.Getter;
 import net.spookly.commands.RouteCommand;
 import net.spookly.commands.SetSpawnCommand;
+import net.spookly.commands.UiCmd;
 import net.spookly.config.LobbySystemConfig;
 import net.spookly.listener.AddPlayerToWorldListener;
 import net.spookly.listener.PlayerConnectListener;
@@ -58,8 +59,6 @@ public class Main extends JavaPlugin {
 
   @Override
   protected void setup() {
-    config.save();
-
     this.getEventRegistry()
         .registerGlobal(PlayerConnectEvent.class, playerConnectListener::execute);
     this.getEventRegistry()
@@ -74,6 +73,7 @@ public class Main extends JavaPlugin {
 
     this.getCommandRegistry().registerCommand(new RouteCommand());
     this.getCommandRegistry().registerCommand(this.setSpawnCommand);
+    this.getCommandRegistry().registerCommand(new UiCmd("ui", "lul"));
     LOGGER.at(Level.INFO).log("Commands registered");
 
     testScheduler();

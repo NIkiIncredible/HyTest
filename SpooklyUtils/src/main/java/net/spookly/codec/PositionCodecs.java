@@ -17,6 +17,7 @@ import lombok.NoArgsConstructor;
 
 public class PositionCodecs {
 
+  public static final LocationArrayCodec LOCATION_ARRAY_CODEC = new LocationArrayCodec();
   public static final BuilderCodec<Vector3d> VECTOR_3D_CODEC =
       BuilderCodec.builder(Vector3d.class, Vector3d::new)
           .append(
